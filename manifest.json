@@ -1,0 +1,9 @@
+{
+  "name": "中外服装史 · 复习工作台",
+  "short_name": "服装史复习",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f6",
+  "theme_color": "#143f43"
+}
